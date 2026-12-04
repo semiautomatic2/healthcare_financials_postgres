@@ -57,12 +57,6 @@ Other observations from the queries:
 - Average R&D intensity: Merck 29.8%, Eli Lilly 24.5%, Bristol-Myers Squibb 22.0%; device makers 7-8%.
 - Eli Lilly's liabilities exceeded 3x equity in every year of the period, AbbVie's in five years (2020-2024).
 
-## About the author
-
-I am a Data Science student looking for a remote junior / internship role in data analysis or data science.
-
-**CV (PDF):** [PASTE_YOUR_CV_LINK_HERE](PASTE_YOUR_CV_LINK_HERE) · **LinkedIn:** [PASTE_YOUR_LINKEDIN_LINK_HERE](PASTE_YOUR_LINKEDIN_LINK_HERE) · **GitHub:** [semiautomatic2](https://github.com/semiautomatic2)
-
 ## About the data
 
 **Companies:** Pfizer, Merck, Eli Lilly, AbbVie, Bristol-Myers Squibb, Johnson & Johnson (pharma/biotech), Abbott, Medtronic (medical devices), UnitedHealth Group, CVS Health (services & insurance).

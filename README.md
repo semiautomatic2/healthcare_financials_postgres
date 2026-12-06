@@ -1,3 +1,9 @@
+# Healthcare financials: PostgreSQL + Tableau dashboard
+
+[![Dashboard](dashboard.png)](https://public.tableau.com/app/profile/eva.berestova/viz/Healthcarefinancialsdashboard/Dashboard1?publish=yes)
+
+**[Open the live interactive dashboard](https://public.tableau.com/app/profile/eva.berestova/viz/Healthcarefinancialsdashboard/Dashboard1?publish=yes)**
+
 # Healthcare Company Financials in PostgreSQL
 
 A small analytics database built from **real SEC EDGAR filings** (Form 10-K, XBRL API) for 10 US healthcare companies: schema design, an automated Python loader, and SQL analysis with window functions, CTEs and a reporting view.

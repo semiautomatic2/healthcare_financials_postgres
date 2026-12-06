@@ -1,10 +1,10 @@
 # Healthcare financials: PostgreSQL + Tableau dashboard
 
+# Healthcare Company Financials in PostgreSQL
+
 [![Dashboard](dashboard.png)](https://public.tableau.com/app/profile/eva.berestova/viz/Healthcarefinancialsdashboard/Dashboard1?publish=yes)
 
 **[Open the live interactive dashboard](https://public.tableau.com/app/profile/eva.berestova/viz/Healthcarefinancialsdashboard/Dashboard1?publish=yes)**
-
-# Healthcare Company Financials in PostgreSQL
 
 A small analytics database built from **real SEC EDGAR filings** (Form 10-K, XBRL API) for 10 US healthcare companies: schema design, an automated Python loader, and SQL analysis with window functions, CTEs and a reporting view.
 
@@ -124,6 +124,7 @@ The schema is in 3NF. Integrity is enforced in the database: `UNIQUE (company_id
 - **Fiscal years.** The year is the year in which the fiscal period ends. Medtronic's year ends in April, so it has FY2026. J&J uses a 52/53-week year; period ends in early January are assigned to the previous year.
 - **Johnson & Johnson** starts in 2021: earlier revenue includes the consumer business that was later spun off, so it is not comparable. Its R&D values are excluded because the automatically selected XBRL tag was unreliable. Both rules are in `COMPANIES` in `load_edgar.py`.
 - **Tags.** Companies change XBRL tags over time, so the loader merges several tags per metric in priority order. If total liabilities are not reported, they are computed as assets minus equity.
+- **AbbVie's equity** was negative in 2019 and 2025, so its debt-to-equity ratio is undefined for those years and left out of the dashboard.
 - Liabilities-to-equity uses total liabilities, not only debt. No R&D tag was found for UnitedHealth and CVS, so their R&D is left empty.
 - The sample is 10 companies and is not representative of the whole sector.
 

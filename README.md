@@ -1,5 +1,3 @@
-# Healthcare financials: PostgreSQL + Tableau dashboard
-
 # Healthcare Company Financials in PostgreSQL
 
 [![Dashboard](dashboard.png)](https://public.tableau.com/app/profile/eva.berestova/viz/Healthcarefinancialsdashboard/Dashboard1?publish=yes)
